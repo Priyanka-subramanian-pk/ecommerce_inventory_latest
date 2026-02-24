@@ -1,0 +1,20 @@
+{
+  "name": "ecommerce_inventory_2",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon src/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "dns": "^0.2.2",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "mongoose": "^9.2.2",
+    "node-cron": "^4.2.1",
+    "nodemon": "^3.1.14"
+  }
+}
